@@ -1,11 +1,11 @@
 <div align="center">
   <img src="assets/campo-andes.webp" alt="Amanecer en pixel art sobre cultivos, un canal de riego y la cordillera de los Andes" width="100%">
   <h1>Felipe Valenzuela 🌱</h1>
-  <p><strong>Ingeniero agrónomo y analista programador</strong> 🇨🇱</p>
+  <p><strong>Agronomía, código y datos desde Chile 🇨🇱</strong></p>
   <p><a href="https://www.linkedin.com/in/felipe-valenzuela-p/">LinkedIn ↗</a> · <a href="mailto:felipeivp@gmail.com">Correo ↗</a></p>
 </div>
 
-Me gusta partir de preguntas concretas del campo —qué plaga aparece en una foto o qué cultivo se ajusta a un suelo y clima— y llevarlas a experimentos con datos.
+Soy ingeniero agrónomo y analista programador. Me gusta partir de preguntas concretas del campo —qué plaga aparece en una foto o qué cultivo se ajusta a un suelo y clima— y llevarlas a experimentos con datos.
 
 ## 🚜 Del campo al código
 

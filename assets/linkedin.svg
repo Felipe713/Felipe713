@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="LinkedIn">
+  <rect width="28" height="28" rx="6" fill="#0A66C2"/>
+  <circle cx="8.75" cy="9" r="1.65" fill="#FFFFFF"/>
+  <rect x="7.3" y="12" width="2.9" height="9" rx="0.5" fill="#FFFFFF"/>
+  <path d="M12.4 12h2.75v1.25h.04c.38-.73 1.32-1.5 2.72-1.5 2.9 0 3.44 1.91 3.44 4.4V21h-2.9v-4.28c0-1.02-.02-2.34-1.42-2.34-1.43 0-1.65 1.11-1.65 2.26V21H12.4v-9z" fill="#FFFFFF"/>
+</svg>

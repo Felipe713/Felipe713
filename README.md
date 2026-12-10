@@ -1,21 +1,31 @@
-# Hola, soy Felipe Valenzuela 🌱
+<div align="center">
+  <img src="assets/campo-andes.webp" alt="Amanecer en pixel art sobre cultivos, un canal de riego y la cordillera de los Andes" width="100%">
+  <h1>Felipe Valenzuela 🌱</h1>
+  <p><strong>Agronomía, código y datos desde Chile 🇨🇱</strong></p>
+  <p><a href="https://www.linkedin.com/in/felipe-valenzuela-p/">LinkedIn ↗</a> · <a href="mailto:felipeivp@gmail.com">Correo ↗</a></p>
+</div>
 
-Soy **ingeniero agrónomo y analista programador**. Me interesa aplicar el aprendizaje automático y la automatización a problemas del sector agrícola chileno, desde identificar plagas en imágenes hasta explorar cómo el suelo y el clima influyen en la elección de un cultivo.
+Soy ingeniero agrónomo y analista programador. Me gusta partir de preguntas concretas del campo —qué plaga aparece en una foto o qué cultivo se ajusta a un suelo y clima— y llevarlas a experimentos con datos.
 
-## Proyectos destacados
+## 🚜 Del campo al código
 
-| Proyecto | Qué hace | Tecnologías |
-| --- | --- | --- |
-| [Agro-Pests](https://github.com/Felipe713/agro-pests) | Clasifica imágenes de 12 tipos de plagas agrícolas mediante aprendizaje por transferencia. | PyTorch · ResNet-18 · Docker |
-| [Recomendador Agro-ML](https://github.com/Felipe713/agro-ml-recomendador) | Proyecto educativo que recomienda trigo o maíz a partir de variables de suelo y clima usando datos sintéticos. | Python · pandas · scikit-learn |
-| [Study Performance](https://github.com/Felipe713/Study_perfomance) | Compara regresión lineal y Random Forest para predecir el rendimiento académico a partir de variables socioeducativas. | Python · pandas · scikit-learn |
+### 🐛 [Agro-Pests ↗](https://github.com/Felipe713/agro-pests)
 
-## Herramientas
+**¿Qué plaga aparece en esta foto?** Entrené un modelo para distinguir 12 tipos de plagas agrícolas a partir de imágenes.
 
-- **Datos y modelos** · Python, pandas, scikit-learn, PyTorch y TensorFlow
-- **Desarrollo** · Linux, Docker, PostgreSQL, Java y GitHub
+`PyTorch` · `ResNet-18` · `Docker`
 
-## Contacto
+### 🌾 [Recomendador Agro-ML ↗](https://github.com/Felipe713/agro-ml-recomendador)
 
-- [LinkedIn](https://www.linkedin.com/in/felipe-valenzuela-p/)
-- [felipeivp@gmail.com](mailto:felipeivp@gmail.com)
+**¿Trigo o maíz?** Probé un modelo de clasificación con datos simulados de suelo y clima para explorar cómo esas variables influyen en la elección del cultivo.
+
+`Python` · `pandas` · `scikit-learn`
+
+## 📊 Más allá del agro
+
+**[Study Performance ↗](https://github.com/Felipe713/Study_perfomance)** · Comparé regresión lineal y Random Forest para estimar el rendimiento académico a partir de variables socioeducativas.
+
+## 🧰 Herramientas de trabajo
+
+**Datos y modelos** · `Python` `pandas` `scikit-learn` `PyTorch` `TensorFlow`  
+**Desarrollo** · `Linux` `Docker` `PostgreSQL` `Java` `GitHub`
